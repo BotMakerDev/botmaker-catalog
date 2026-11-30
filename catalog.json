@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-11-30T14:21:13Z",
+  "builtAt" : "2026-11-30T17:03:23Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -8,6 +8,13 @@
     "name" : "BotMaker Basics",
     "stars" : 0,
     "releases" : [ {
+      "tag" : "v0.13.0",
+      "commit" : "1f8398d16e2a0d0466417adebc8e2b5266756ab8",
+      "jarSha256" : "3c05dbe822de0e9eb80a86e855db313374bc057471aa87f43d55b3cda0537f0c",
+      "pomSha256" : "fa08f025ac6b67a210e4eab157bdb9d953764c6fb4222896bf26174f2839518f",
+      "minContractVersion" : "v0.22.0",
+      "publishedAt" : "2026-11-30T01:52:59Z"
+    }, {
       "tag" : "v0.12.0",
       "commit" : "1d4761f422fad4215138fa88f43575be40d6f08e",
       "jarSha256" : "841f8e701782c1ce8be46b46f370303856504e90c37b5fd419df9d47461377d0",
@@ -92,7 +99,7 @@
       "minContractVersion" : "v0.10.0",
       "publishedAt" : "2026-10-18T17:13:09Z"
     } ],
-    "updatedAt" : "2026-11-27T16:09:31Z"
+    "updatedAt" : "2026-11-30T01:52:59Z"
   }, {
     "repo" : "BotMakerDev/botmaker-sdk",
     "rank" : "admin",
