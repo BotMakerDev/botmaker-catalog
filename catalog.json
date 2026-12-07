@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-06T12:33:00Z",
+  "builtAt" : "2026-12-07T14:08:34Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -195,10 +195,10 @@
       } ],
       "bmkSha256" : "fc4a229284f128e817e33830b23b60a1ed63e7731d020eafcc50ec83c2dbf0b0",
       "publishedAt" : "2026-11-24T15:08:08Z",
-      "downloads" : 15
+      "downloads" : 16
     } ],
     "updatedAt" : "2026-11-24T15:08:08Z",
-    "downloads" : 15
+    "downloads" : 16
   }, {
     "repo" : "LiQiyeDev/SwordXStaff",
     "rank" : "admin",
@@ -212,9 +212,9 @@
       } ],
       "bmkSha256" : "233d4ec88b447d3b55940e3c24b542b44f6fb149a10682f1a53542005abbe017",
       "publishedAt" : "2026-11-20T21:47:07Z",
-      "downloads" : 21
+      "downloads" : 22
     } ],
     "updatedAt" : "2026-11-20T21:47:07Z",
-    "downloads" : 21
+    "downloads" : 22
   } ]
 }
