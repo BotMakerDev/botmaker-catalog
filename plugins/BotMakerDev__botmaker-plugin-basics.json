@@ -65,5 +65,10 @@
     "commit" : "1f8398d16e2a0d0466417adebc8e2b5266756ab8",
     "jarSha256" : "3c05dbe822de0e9eb80a86e855db313374bc057471aa87f43d55b3cda0537f0c",
     "pomSha256" : "fa08f025ac6b67a210e4eab157bdb9d953764c6fb4222896bf26174f2839518f"
+  }, {
+    "tag" : "v0.14.0",
+    "commit" : "eba80735e21d68a9e77ec6ad617442f27449de09",
+    "jarSha256" : "d0a590a211013f64737682ff1fe54ff560846ff9f5ffb5e4a55119e00d4a550d",
+    "pomSha256" : "1a58fc25203726969dbec214455a4ffa5a61920b9a50d8f236dcafedea12aee6"
   } ]
 }
