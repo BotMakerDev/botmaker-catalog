@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-14T22:31:35Z",
+  "builtAt" : "2026-12-14T22:32:41Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -222,6 +222,16 @@
     "rank" : "admin",
     "stars" : 0,
     "releases" : [ {
+      "tag" : "v0.2.1",
+      "commit" : "cebb36069887003aacb6a2d6b76cd120e7b4761d",
+      "plugins" : [ {
+        "repo" : "BotMakerDev/botmaker-sdk",
+        "version" : "v1.14.0"
+      } ],
+      "bmkSha256" : "fe0c2f6c368c7d4598b1bd7b08ec50d8c20e405c305ab5a0aa49c2c71b1a2028",
+      "publishedAt" : "2026-12-14T22:28:14Z",
+      "downloads" : 0
+    }, {
       "tag" : "v0.2.0",
       "commit" : "8dd4c392e007d07cf7387d83482ad85fe036ba6e",
       "plugins" : [ {
@@ -232,7 +242,7 @@
       "publishedAt" : "2026-12-14T21:42:37Z",
       "downloads" : 3
     } ],
-    "updatedAt" : "2026-12-14T21:42:37Z",
+    "updatedAt" : "2026-12-14T22:28:14Z",
     "downloads" : 3
   }, {
     "repo" : "LiQiyeDev/GoogleSignOut",
