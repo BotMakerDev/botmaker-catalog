@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-14T22:04:52Z",
+  "builtAt" : "2026-12-14T22:07:11Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -8,6 +8,13 @@
     "name" : "BotMaker Basics",
     "stars" : 0,
     "releases" : [ {
+      "tag" : "v0.14.0",
+      "commit" : "eba80735e21d68a9e77ec6ad617442f27449de09",
+      "jarSha256" : "d0a590a211013f64737682ff1fe54ff560846ff9f5ffb5e4a55119e00d4a550d",
+      "pomSha256" : "1a58fc25203726969dbec214455a4ffa5a61920b9a50d8f236dcafedea12aee6",
+      "minContractVersion" : "v0.23.0",
+      "publishedAt" : "2026-12-14T19:38:40Z"
+    }, {
       "tag" : "v0.13.0",
       "commit" : "1f8398d16e2a0d0466417adebc8e2b5266756ab8",
       "jarSha256" : "3c05dbe822de0e9eb80a86e855db313374bc057471aa87f43d55b3cda0537f0c",
@@ -99,7 +106,7 @@
       "minContractVersion" : "v0.10.0",
       "publishedAt" : "2026-10-18T17:13:09Z"
     } ],
-    "updatedAt" : "2026-11-30T01:52:59Z"
+    "updatedAt" : "2026-12-14T19:38:40Z"
   }, {
     "repo" : "BotMakerDev/botmaker-sdk",
     "rank" : "admin",
@@ -107,6 +114,18 @@
     "name" : "BotMaker SDK",
     "stars" : 1,
     "releases" : [ {
+      "tag" : "v1.14.0",
+      "commit" : "ef3543d512f12d12c32ec0772fc753e5f97b0068",
+      "jarSha256" : "9696eb59af0f662ceff29dcf41de34152b59a092f68da21ff4900a381d5b41f7",
+      "pomSha256" : "9222dc4eb7eecbc6385d415118080b72eea12e65df82c9a7406acc00dd12bcad",
+      "minContractVersion" : "v0.23.0",
+      "editorDependencies" : [ "com.google.zxing:core:3.5.3" ],
+      "plugins" : [ {
+        "repo" : "BotMakerDev/botmaker-plugin-basics",
+        "version" : "v0.14.0"
+      } ],
+      "publishedAt" : "2026-12-14T19:40:24Z"
+    }, {
       "tag" : "v1.11.0",
       "commit" : "9ddd0a369a9142682e7e1ca9a03ab28656075cee",
       "jarSha256" : "7b2c654ebde52cea93f5a596363daab8b020da790452a5f8f31d627c8d78b6c8",
@@ -179,7 +198,7 @@
       } ],
       "publishedAt" : "2026-10-18T17:16:44Z"
     } ],
-    "updatedAt" : "2026-11-16T15:09:32Z"
+    "updatedAt" : "2026-12-14T19:40:24Z"
   } ],
   "bots" : [ {
     "repo" : "LiQiyeDev/GoogleChooseAccount",
