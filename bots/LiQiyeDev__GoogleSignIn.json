@@ -1,0 +1,8 @@
+{
+  "repo" : "LiQiyeDev/GoogleSignIn",
+  "releases" : [ {
+    "tag" : "v0.2.0",
+    "commit" : "8dd4c392e007d07cf7387d83482ad85fe036ba6e",
+    "bmkSha256" : "ff5d44e353c6fb14ab67980c66a2d05271eb89652dfe2a2153f5b432e0a6ebbf"
+  } ]
+}
