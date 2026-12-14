@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-14T22:32:41Z",
+  "builtAt" : "2026-12-14T22:56:45Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -205,6 +205,16 @@
     "rank" : "admin",
     "stars" : 0,
     "releases" : [ {
+      "tag" : "v0.1.1",
+      "commit" : "27314135fcd902a31be3975045beff31806e60db",
+      "plugins" : [ {
+        "repo" : "BotMakerDev/botmaker-sdk",
+        "version" : "v1.14.0"
+      } ],
+      "bmkSha256" : "d70bcfe4d84f1fd75fbb0dbfa02c8dd6fa87d3095b695d3535ef4c5ce2736fca",
+      "publishedAt" : "2026-12-14T22:27:13Z",
+      "downloads" : 1
+    }, {
       "tag" : "v0.1.0",
       "commit" : "aa9a141e45cd359a15fafbeef15e3dc30da51e77",
       "plugins" : [ {
@@ -213,10 +223,10 @@
       } ],
       "bmkSha256" : "807b0aee16d728dd76f84bd7e125132be239335046866ba84b1c567381d2e008",
       "publishedAt" : "2026-12-14T21:44:31Z",
-      "downloads" : 4
+      "downloads" : 5
     } ],
-    "updatedAt" : "2026-12-14T21:44:31Z",
-    "downloads" : 4
+    "updatedAt" : "2026-12-14T22:27:13Z",
+    "downloads" : 6
   }, {
     "repo" : "LiQiyeDev/GoogleSignIn",
     "rank" : "admin",
@@ -230,7 +240,7 @@
       } ],
       "bmkSha256" : "fe0c2f6c368c7d4598b1bd7b08ec50d8c20e405c305ab5a0aa49c2c71b1a2028",
       "publishedAt" : "2026-12-14T22:28:14Z",
-      "downloads" : 0
+      "downloads" : 2
     }, {
       "tag" : "v0.2.0",
       "commit" : "8dd4c392e007d07cf7387d83482ad85fe036ba6e",
@@ -240,10 +250,10 @@
       } ],
       "bmkSha256" : "ff5d44e353c6fb14ab67980c66a2d05271eb89652dfe2a2153f5b432e0a6ebbf",
       "publishedAt" : "2026-12-14T21:42:37Z",
-      "downloads" : 3
+      "downloads" : 5
     } ],
     "updatedAt" : "2026-12-14T22:28:14Z",
-    "downloads" : 3
+    "downloads" : 7
   }, {
     "repo" : "LiQiyeDev/GoogleSignOut",
     "rank" : "admin",
@@ -257,7 +267,7 @@
       } ],
       "bmkSha256" : "e60f1a2ecd92cde6f15ba00a415b08c82c46a83f1b31c33bf66739754e77366c",
       "publishedAt" : "2026-12-14T22:27:47Z",
-      "downloads" : 0
+      "downloads" : 2
     }, {
       "tag" : "v0.1.0",
       "commit" : "61785fc5d1e87b60fb789524e82a06800467a166",
@@ -267,10 +277,10 @@
       } ],
       "bmkSha256" : "e5409ba62cac6e5bed04f28c0e46fca1ca4e06a3c5f2b1dcde26062cafd562d4",
       "publishedAt" : "2026-12-14T21:43:56Z",
-      "downloads" : 4
+      "downloads" : 5
     } ],
     "updatedAt" : "2026-12-14T22:27:47Z",
-    "downloads" : 4
+    "downloads" : 7
   }, {
     "repo" : "LiQiyeDev/SwordXStaff",
     "rank" : "admin",
@@ -284,9 +294,9 @@
       } ],
       "bmkSha256" : "233d4ec88b447d3b55940e3c24b542b44f6fb149a10682f1a53542005abbe017",
       "publishedAt" : "2026-11-20T21:47:07Z",
-      "downloads" : 33
+      "downloads" : 34
     } ],
     "updatedAt" : "2026-11-20T21:47:07Z",
-    "downloads" : 33
+    "downloads" : 34
   } ]
 }
