@@ -1,0 +1,8 @@
+{
+  "repo" : "LiQiyeDev/GoogleSignOut",
+  "releases" : [ {
+    "tag" : "v0.1.0",
+    "commit" : "61785fc5d1e87b60fb789524e82a06800467a166",
+    "bmkSha256" : "e5409ba62cac6e5bed04f28c0e46fca1ca4e06a3c5f2b1dcde26062cafd562d4"
+  } ]
+}
