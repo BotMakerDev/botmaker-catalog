@@ -4,5 +4,9 @@
     "tag" : "v0.2.0",
     "commit" : "8dd4c392e007d07cf7387d83482ad85fe036ba6e",
     "bmkSha256" : "ff5d44e353c6fb14ab67980c66a2d05271eb89652dfe2a2153f5b432e0a6ebbf"
+  }, {
+    "tag" : "v0.2.1",
+    "commit" : "cebb36069887003aacb6a2d6b76cd120e7b4761d",
+    "bmkSha256" : "fe0c2f6c368c7d4598b1bd7b08ec50d8c20e405c305ab5a0aa49c2c71b1a2028"
   } ]
 }
