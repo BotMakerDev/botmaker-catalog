@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-23T10:52:14Z",
+  "builtAt" : "2026-12-23T11:04:24Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -121,6 +121,18 @@
     "name" : "BotMaker SDK",
     "stars" : 1,
     "releases" : [ {
+      "tag" : "v1.15.2",
+      "commit" : "fef1ad0be01c79f423cff009c156c8d2ec32a872",
+      "jarSha256" : "8972972ed3972ce691e7452ef6ccd3f641209ba193bb5c9699fea491999107fe",
+      "pomSha256" : "c0ac3d129bcacd81bedc8c587e14fdb1cb3f51918145fc279c4f9da1d32a4401",
+      "minContractVersion" : "v0.24.0",
+      "editorDependencies" : [ "com.google.zxing:core:3.5.3" ],
+      "plugins" : [ {
+        "repo" : "BotMakerDev/botmaker-plugin-basics",
+        "version" : "v0.15.1"
+      } ],
+      "publishedAt" : "2026-12-23T10:57:38Z"
+    }, {
       "tag" : "v1.15.1",
       "commit" : "3981dd88abe0945a6053bb224ab8484c15793b2b",
       "jarSha256" : "fa7119bd4c95d42bf58eb1716890faf0c112a1e76a2fc40b8efab1028e92e933",
@@ -217,7 +229,7 @@
       } ],
       "publishedAt" : "2026-10-18T17:16:44Z"
     } ],
-    "updatedAt" : "2026-12-22T11:07:17Z"
+    "updatedAt" : "2026-12-23T10:57:38Z"
   } ],
   "bots" : [ {
     "repo" : "LiQiyeDev/GoogleChooseAccount",
