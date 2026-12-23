@@ -1,6 +1,6 @@
 {
   "schemaVersion" : 6,
-  "builtAt" : "2026-12-22T11:12:41Z",
+  "builtAt" : "2026-12-23T10:49:30Z",
   "plugins" : [ {
     "repo" : "BotMakerDev/botmaker-plugin-basics",
     "rank" : "admin",
@@ -221,7 +221,7 @@
       } ],
       "bmkSha256" : "d70bcfe4d84f1fd75fbb0dbfa02c8dd6fa87d3095b695d3535ef4c5ce2736fca",
       "publishedAt" : "2026-12-14T22:27:13Z",
-      "downloads" : 27
+      "downloads" : 28
     }, {
       "tag" : "v0.1.0",
       "commit" : "aa9a141e45cd359a15fafbeef15e3dc30da51e77",
@@ -234,7 +234,7 @@
       "downloads" : 5
     } ],
     "updatedAt" : "2026-12-14T22:27:13Z",
-    "downloads" : 32
+    "downloads" : 33
   }, {
     "repo" : "LiQiyeDev/GoogleSignIn",
     "rank" : "admin",
@@ -248,7 +248,7 @@
       } ],
       "bmkSha256" : "fe0c2f6c368c7d4598b1bd7b08ec50d8c20e405c305ab5a0aa49c2c71b1a2028",
       "publishedAt" : "2026-12-14T22:28:14Z",
-      "downloads" : 27
+      "downloads" : 28
     }, {
       "tag" : "v0.2.0",
       "commit" : "8dd4c392e007d07cf7387d83482ad85fe036ba6e",
@@ -261,7 +261,7 @@
       "downloads" : 5
     } ],
     "updatedAt" : "2026-12-14T22:28:14Z",
-    "downloads" : 32
+    "downloads" : 33
   }, {
     "repo" : "LiQiyeDev/GoogleSignOut",
     "rank" : "admin",
@@ -275,7 +275,7 @@
       } ],
       "bmkSha256" : "e60f1a2ecd92cde6f15ba00a415b08c82c46a83f1b31c33bf66739754e77366c",
       "publishedAt" : "2026-12-14T22:27:47Z",
-      "downloads" : 26
+      "downloads" : 27
     }, {
       "tag" : "v0.1.0",
       "commit" : "61785fc5d1e87b60fb789524e82a06800467a166",
@@ -288,7 +288,7 @@
       "downloads" : 5
     } ],
     "updatedAt" : "2026-12-14T22:27:47Z",
-    "downloads" : 31
+    "downloads" : 32
   }, {
     "repo" : "LiQiyeDev/SwordXStaff",
     "rank" : "admin",
@@ -302,7 +302,7 @@
       } ],
       "bmkSha256" : "d2a890963fe3fe5fa1141a4c076db10f94497b672446634b4c219550fc91f00b",
       "publishedAt" : "2026-12-15T00:46:07Z",
-      "downloads" : 26
+      "downloads" : 27
     }, {
       "tag" : "v0.1.2",
       "commit" : "0cfcc848d62fd723e37024feb864cd63d4d9c39d",
@@ -315,6 +315,6 @@
       "downloads" : 34
     } ],
     "updatedAt" : "2026-12-15T00:46:07Z",
-    "downloads" : 60
+    "downloads" : 61
   } ]
 }
